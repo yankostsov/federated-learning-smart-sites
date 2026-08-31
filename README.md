@@ -127,6 +127,10 @@ This project intentionally keeps a narrow, fully-understood scope rather than a 
 
 Python, PyTorch, [Flower](https://flower.ai/) (federated learning framework), NumPy, Matplotlib.
 
+## Author
+
+**Yan Kostsov** — [LinkedIn](https://www.linkedin.com/in/yankostsov) · AI4CI Master's student, Avignon Université
+
 ## License
 
-MIT
+MIT — see [LICENSE](LICENSE).
